@@ -32,6 +32,15 @@ The participants must coordinate their breathing to stabilise and steer the crea
 
 *The whale in the Unity editor.*
 
+## Two ways of steering
+
+We prototyped two ways for two people to steer one body:
+
+- **Differential:** each player controls one side of the whale, like tilting a flipper. The difference between the two sides sets the direction.
+- **Phase shift:** the direction depends on whether the two players breathe in or out of sync.
+
+Both were tested in an early Unity prototype. In this version, the phase shift mode is simplified and does not use the full calculation.
+
 ## Raymarching experiments
 
 A cube and a sphere, representing the participants, dynamically merge or separate according to the degree of synchronisation between their breathing patterns. The shader translates an otherwise invisible relationship between two bodies into a continuously changing visual form.
@@ -63,7 +72,13 @@ Unity 2021.3.21f1, URP, OpenXR. The full experience needs two participants, the 
 
 ## Team and credits
 
-A team project from 2023. I did most of the software: the Unity interaction, the breathing control, the networking and the raymarching visuals. I also built the breathing belt. Florian Beck wrote part of the Arduino code. [PhilippDaube96](https://github.com/PhilippDaube96) was also on the team.
+A team project from 2023 by Imad El Khechen, Florian Beck and Philipp Daube.
+
+- **Imad El Khechen:** networking between the two players, whale movement, CAVE camera setup, raymarching visuals, and the idea and making of the breathing belt
+- **Florian Beck:** Arduino code, sensor connection, navigation prototypes, help with the belt
+- **[Philipp Daube](https://github.com/PhilippDaube96):** AI narrator, scene transitions, bubble and portal shaders
+
+Imad and Florian both worked on the signal processing.
 
 Uses [uRaymarching](https://github.com/hecomi/uRaymarching) by hecomi (MIT), Photon, Uduino and whisper.unity.
 
